@@ -1,0 +1,108 @@
+{
+  "world": {
+    "file": "world.svg?v=fc29697f1e",
+    "type": "miller",
+    "rotate": -115,
+    "k": 101.8592,
+    "tx": 320,
+    "ty": 234.6237,
+    "viewBox": [
+      0,
+      70.5,
+      640,
+      273.3
+    ],
+    "countries": "world-countries.json?v=10abc2da02"
+  },
+  "nz": {
+    "file": "nz.svg?v=00fe734265",
+    "type": "mercator",
+    "k": 2291.8312,
+    "tx": -6618,
+    "ty": -1421.6336,
+    "viewBox": [
+      0,
+      0,
+      560,
+      780
+    ]
+  },
+  "ausbali": {
+    "file": "ausbali.svg?v=56728fc902",
+    "type": "mercator",
+    "k": 746.7038,
+    "tx": -1415.2693,
+    "ty": -63.4549,
+    "viewBox": [
+      0,
+      0,
+      640,
+      460
+    ]
+  },
+  "sea": {
+    "file": "sea.svg?v=ac38fd2e56",
+    "type": "mercator",
+    "k": 1811.6182,
+    "tx": -3040.9548,
+    "ty": 789.3473,
+    "viewBox": [
+      0,
+      0,
+      460,
+      640
+    ]
+  },
+  "split": {
+    "file": "split.svg?v=b29e060296",
+    "type": "mercator",
+    "k": 651.8828,
+    "tx": -874.6376,
+    "ty": 517.9285,
+    "viewBox": [
+      0,
+      0,
+      640,
+      420
+    ]
+  },
+  "korea": {
+    "file": "korea.svg?v=083c07c822",
+    "type": "mercator",
+    "k": 4465.1194,
+    "tx": -9670.6207,
+    "ty": 3326.5736,
+    "viewBox": [
+      0,
+      0,
+      500,
+      640
+    ]
+  },
+  "japan": {
+    "file": "japan.svg?v=07d7d86fdb",
+    "type": "mercator",
+    "k": 1681.5192,
+    "tx": -3745.0845,
+    "ty": 1526.8901,
+    "viewBox": [
+      0,
+      0,
+      560,
+      600
+    ]
+  },
+  "europe": {
+    "file": "europe.svg?v=80d467495a",
+    "type": "mercator",
+    "k": 765.1334,
+    "tx": 16.3189,
+    "ty": 1119.6834,
+    "viewBox": [
+      0,
+      0,
+      480,
+      640
+    ]
+  }
+}
